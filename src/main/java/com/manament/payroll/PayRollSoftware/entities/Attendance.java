@@ -9,7 +9,7 @@ import java.time.LocalTime;
 
 @Entity
 @Table(name = "attendance")
-public class Attendance {
+public class  Attendance {
 
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)

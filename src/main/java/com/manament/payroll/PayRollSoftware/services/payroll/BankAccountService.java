@@ -1,13 +1,12 @@
 package com.manament.payroll.PayRollSoftware.services.payroll;
-
-import com.manament.payroll.PayRollSoftware.entities.payroll.BankAccount;
+import com.manament.payroll.PayRollSoftware.models.Dtos.BankAccountDto;
 
 import java.util.List;
 
 public interface BankAccountService{
-    BankAccount save(BankAccount companyAddress);
-    List<BankAccount> getAll();
-    BankAccount getById(Long id);
-    BankAccount update(Long id, BankAccount companyAddress);
+    BankAccountDto save(BankAccountDto companyAddress);
+    List<BankAccountDto> getAll();
+    BankAccountDto getById(Long id);
+    BankAccountDto update(Long id, BankAccountDto companyAddress);
     void delete(Long id);
 }

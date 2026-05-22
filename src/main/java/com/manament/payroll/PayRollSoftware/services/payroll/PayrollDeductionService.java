@@ -1,5 +1,6 @@
 package com.manament.payroll.PayRollSoftware.services.payroll;
-import com.manament.payroll.PayRollSoftware.entities.payroll.PayrollDeduction;
+
+import com.manament.payroll.PayRollSoftware.models.Dtos.PayrollDeduction;
 
 import java.util.List;
 

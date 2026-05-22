@@ -1,14 +1,13 @@
 package com.manament.payroll.PayRollSoftware.services;
 
-import com.manament.payroll.PayRollSoftware.entities.Education;
-import com.manament.payroll.PayRollSoftware.entities.Leave;
+import com.manament.payroll.PayRollSoftware.models.Dtos.LeaveDto;
 
 import java.util.List;
 
 public interface LeaveService{
-    Leave save(Leave leave);
-    List<Leave> getAll();
-    Leave getById(Long id);
-    Leave update(Long id, Leave leave);
+    LeaveDto save(LeaveDto leave);
+    List<LeaveDto> getAll();
+    LeaveDto getById(Long id);
+    LeaveDto update(Long id, LeaveDto leave);
     void delete(Long id);
 }

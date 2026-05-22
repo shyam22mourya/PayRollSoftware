@@ -1,11 +1,11 @@
 package com.manament.payroll.PayRollSoftware.services.payroll;
-import com.manament.payroll.PayRollSoftware.entities.payroll.Declaration;
+import com.manament.payroll.PayRollSoftware.models.Dtos.DeclarationDto;
 import java.util.List;
 
 public interface DeclarationService{
-    Declaration save(Declaration companyAddress);
-    List<Declaration> getAll();
-    Declaration getById(Long id);
-    Declaration update(Long id, Declaration companyAddress);
+    DeclarationDto save(DeclarationDto companyAddress);
+    List<DeclarationDto> getAll();
+    DeclarationDto getById(Long id);
+    DeclarationDto update(Long id, DeclarationDto companyAddress);
     void delete(Long id);
 }

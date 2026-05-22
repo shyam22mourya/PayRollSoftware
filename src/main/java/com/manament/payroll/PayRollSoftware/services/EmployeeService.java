@@ -1,16 +1,17 @@
 package com.manament.payroll.PayRollSoftware.services;
 
 import com.manament.payroll.PayRollSoftware.entities.Employee;
+import com.manament.payroll.PayRollSoftware.models.Dtos.EmployeeDto;
 
 import java.util.List;
 
 public interface EmployeeService {
-    Employee save(Employee employee);
-    List<Employee> getAll();
+    EmployeeDto save(EmployeeDto employee);
+    List<EmployeeDto> getAll();
 
-    Employee getById(Long id);
+    EmployeeDto getById(Long id);
 
-    Employee update(Long id, Employee employee);
+    EmployeeDto update(Long id, EmployeeDto employee);
 
     void delete(Long id);
 }
